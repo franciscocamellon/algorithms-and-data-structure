@@ -1,8 +1,0 @@
-
-
-STRUCTURES_INPUT_FILE = "lista_arquivos_total.txt"
-STRUCTURES_LOOP_REPETITIONS = 100000
-
-SORT_INPUT_FILE = "lista_arquivos.txt"
-SORT_SAMPLE_SIZE = [1000, 5000, 10000]
-
