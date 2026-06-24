@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-06-21T17:34:00",
+  "authorization_notice": "Executar somente em laboratorio, alvo proprio ou alvo autorizado.",
+  "dns": {
+    "target": "zonetransfer.me",
+    "standard_records": [],
+    "raw_standard_output": "Ferramenta nao encontrada: dnsrecon",
+    "raw_bruteforce_output": ""
+  },
+  "nmap": {
+    "target": "scanme.nmap.org",
+    "error": "Biblioteca python-nmap nao instalada. Use: pip install python-nmap",
+    "hosts": []
+  }
+}
